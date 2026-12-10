@@ -39,10 +39,10 @@ pip install -r requirements.txt
 - **Link Dashboard (Looker Studio / Tableau Public):** `[https://public.tableau.com/app/profile/angela.caroline.budiman/viz/dicoding-submission/Dashboard1?publish=yes]`
 - **Screenshot Dashboard:**
 - 
-`Angela Caroline Budiman_dicoding-dashboard.png` 
+`angiee_dicoding-dashboard.png` 
 <img width="1920" height="1080" alt="Screenshot (1511)" src="https://github.com/user-attachments/assets/b1db914b-d1fd-4b4b-a8bd-f7b0289243b9" />
 
-`Angela Caroline Budiman_dicoding-dashboard(2).png`
+`angiee Caroline Budiman_dicoding-dashboard(2).png`
 <img width="1920" height="1080" alt="Screenshot (1512)" src="https://github.com/user-attachments/assets/3dda6719-51be-42a5-857d-6f6f70649932" />
 
 ---
@@ -67,7 +67,7 @@ Berdasarkan hasil *Exploratory Data Analysis* (EDA) dan analisis *feature import
 2. **Jabatan & Departemen (*JobRole* & *Department*):** Posisi *Sales Representative*, *Laboratory Technician*, dan *Human Resources* memiliki tingkat *attrition* tertinggi.
 3. **Kompensasi & Jenjang Karier (*MonthlyIncome* & *JobLevel*):** Karyawan pada *JobLevel* 1 dengan pendapatan bulanan rendah (`<3k`) paling rentan keluar.
 4. **Usia & Masa Kerja (*Age* & *YearsAtCompany*):** Karyawan berusia lebih muda dan memiliki masa kerja singkat cenderung lebih mudah berpindah perusahaan.
-5. **Kepuasan Kerja & Lingkungan (*JobSatisfaction*, *EnvironmentSatisfaction*, *WorkLifeBalance*):** Tingkat kepuasan yang rendah berkorelasi langsung dengan meningkatnya *attrition*.
+5. **Kepuasan Kerja & Lingkungan (*JobSatisfaction*, *EnvironmentSatisfaction*, *WorkLifeBalance*):** Tingkat kepuasan kerja, lingkungan, dan keseimbangan kehidupan kerja yang lebih rendah terlihat berkaitan dengan kecenderungan attrition yang lebih tinggi dalam data.
 
 ---
 
